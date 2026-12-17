@@ -11,6 +11,7 @@ en allemand (`/de/`). Aucune donnée personnelle.
 | `contenu/` | tous les textes, un fichier YAML par page et par langue, et les chiffres (`donnees.yml`) ; voir `contenu/LISEZMOI.md` |
 | `outils/generer.py` | la structure des pages ; génère `_site/` après avoir vérifié la cohérence des langues |
 | `outils/image_partage.py` | dessine les images de partage de chaque langue |
+| `statique/` | pages autonomes recopiées telles quelles à la racine, sans menu ni plan du site (ex. `batterie.html`, coach de tempo à la batterie, `noindex`) |
 | `assets/` | feuille de style, police, compteur, icône, images de partage |
 | `.github/workflows/pages.yml` | génère à chaque pull request ; génère et publie sur GitHub Pages à chaque poussée sur `main` |
 
